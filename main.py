@@ -10,12 +10,6 @@ y_axis = -100
 race_on = False
 turtles = []
 winner = ""
-# def build_turtle(c, y, Turtle):
-#     var_turtle = Turtle(shape="Turtle")
-#     var_turtle.color(c)
-#     var_turtle.penup()
-#     var_turtle.goto(-230,y)
-
 
 for color in colors:
     turtle = Turtle(shape="turtle")
